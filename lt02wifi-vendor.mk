@@ -18,6 +18,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/lt02wifi/proprietary/bin/MarvellWirelessDaemon:system/bin/MarvellWirelessDaemon \
     vendor/samsung/lt02wifi/proprietary/bin/macloader:system/bin/macloader \
     vendor/samsung/lt02wifi/proprietary/bin/sensord:system/bin/sensord \
+    vendor/samsung/lt02wifi/proprietary/etc/asound.conf:system/etc/asound.conf \
     vendor/samsung/lt02wifi/proprietary/etc/audio/LVVEFS_Rx_Configuration.txt:system/etc/audio/LVVEFS_Rx_Configuration.txt \
     vendor/samsung/lt02wifi/proprietary/etc/audio/LVVEFS_Tx_Configuration.txt:system/etc/audio/LVVEFS_Tx_Configuration.txt \
     vendor/samsung/lt02wifi/proprietary/etc/audio/Rx_ControlParams_BLUETOOTH_HEADSET.txt:system/etc/audio/Rx_ControlParams_BLUETOOTH_HEADSET.txt \
@@ -94,6 +95,7 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/lt02wifi/proprietary/lib/lib_SamsungRec_V01006.so:system/lib/lib_SamsungRec_V01006.so \
     vendor/samsung/lt02wifi/proprietary/lib/lib_Samsung_Resampler.so:system/lib/lib_Samsung_Resampler.so \
     vendor/samsung/lt02wifi/proprietary/lib/lib_Samsung_SB_AM_for_ICS_v04004.so:system/lib/lib_Samsung_SB_AM_for_ICS_v04004.so \
+    vendor/samsung/lt02wifi/proprietary/lib/libacm.so:system/lib/libacm.so \
     vendor/samsung/lt02wifi/proprietary/lib/libacoustic.so:system/lib/libacoustic.so \
     vendor/samsung/lt02wifi/proprietary/lib/libasound.so:system/lib/libasound.so \
     vendor/samsung/lt02wifi/proprietary/lib/libaudiodebugtool.so:system/lib/libaudiodebugtool.so \
@@ -124,4 +126,24 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/lt02wifi/proprietary/lib/libsamsungSoundbooster.so:system/lib/libsamsungSoundbooster.so \
     vendor/samsung/lt02wifi/proprietary/lib/libsecril-client.so:system/lib/libsecril-client.so \
     vendor/samsung/lt02wifi/proprietary/lib/libstagefrighthw.so:system/lib/libstagefrighthw.so \
+    vendor/samsung/lt02wifi/proprietary/usr/lib/alsa-lib/libasound_module_ctl_codec.so:system/usr/lib/alsa-lib/libasound_module_ctl_codec.so \
+    vendor/samsung/lt02wifi/proprietary/usr/lib/alsa-lib/libasound_module_ctl_phone.so:system/usr/lib/alsa-lib/libasound_module_ctl_phone.so \
+    vendor/samsung/lt02wifi/proprietary/usr/lib/alsa-lib/libasound_module_pcm_phone.so:system/usr/lib/alsa-lib/libasound_module_pcm_phone.so \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/alsa.conf:system/usr/share/alsa/alsa.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/cards/aliases.conf:system/usr/share/alsa/cards/aliases.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/centor_lfe.conf:system/usr/share/alsa/pcm/centor_lfe.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/default.conf:system/usr/share/alsa/pcm/default.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/dmix.conf:system/usr/share/alsa/pcm/dmix.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/dpl.conf:system/usr/share/alsa/pcm/dpl.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/dsnoop.conf:system/usr/share/alsa/pcm/dsnoop.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/front.conf:system/usr/share/alsa/pcm/front.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/iec958.conf:system/usr/share/alsa/pcm/iec958.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/modem.conf:system/usr/share/alsa/pcm/modem.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/rear.conf:system/usr/share/alsa/pcm/rear.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/side.conf:system/usr/share/alsa/pcm/side.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/surround40.conf:system/usr/share/alsa/pcm/surround40.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/surround41.conf:system/usr/share/alsa/pcm/surround41.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/surround50.conf:system/usr/share/alsa/pcm/surround50.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/surround51.conf:system/usr/share/alsa/pcm/surround51.conf \
+    vendor/samsung/lt02wifi/proprietary/usr/share/alsa/pcm/surround71.conf:system/usr/share/alsa/pcm/surround71.conf \
     vendor/samsung/lt02wifi/proprietary/vendor/lib/hw/lights.mrvl.so:system/vendor/lib/hw/lights.mrvl.so
