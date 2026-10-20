@@ -85,7 +85,6 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/lt02wifi/proprietary/lib/hw/audio_path.voip.mrvl.so:system/lib/hw/audio_path.voip.mrvl.so \
     vendor/samsung/lt02wifi/proprietary/lib/hw/audio_path.vt.mrvl.so:system/lib/hw/audio_path.vt.mrvl.so \
     vendor/samsung/lt02wifi/proprietary/lib/hw/gralloc.mrvl.so:system/lib/hw/gralloc.mrvl.so \
-    vendor/samsung/lt02wifi/proprietary/lib/hw/power.mrvl.so:system/lib/hw/power.mrvl.so \
     vendor/samsung/lt02wifi/proprietary/lib/hw/sensors.mrvl.so:system/lib/hw/sensors.mrvl.so \
     vendor/samsung/lt02wifi/proprietary/lib/libGAL.so:system/lib/libGAL.so \
     vendor/samsung/lt02wifi/proprietary/lib/libGLESv2SC.so:system/lib/libGLESv2SC.so \
