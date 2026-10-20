@@ -85,12 +85,10 @@ PRODUCT_COPY_FILES += \
     vendor/samsung/lt02wifi/proprietary/lib/hw/audio_path.voip.mrvl.so:system/lib/hw/audio_path.voip.mrvl.so \
     vendor/samsung/lt02wifi/proprietary/lib/hw/audio_path.vt.mrvl.so:system/lib/hw/audio_path.vt.mrvl.so \
     vendor/samsung/lt02wifi/proprietary/lib/hw/gralloc.mrvl.so:system/lib/hw/gralloc.mrvl.so \
-    vendor/samsung/lt02wifi/proprietary/lib/hw/hwcomposer.mrvl.so:system/lib/hw/hwcomposer.mrvl.so \
     vendor/samsung/lt02wifi/proprietary/lib/hw/power.mrvl.so:system/lib/hw/power.mrvl.so \
     vendor/samsung/lt02wifi/proprietary/lib/hw/sensors.mrvl.so:system/lib/hw/sensors.mrvl.so \
     vendor/samsung/lt02wifi/proprietary/lib/libGAL.so:system/lib/libGAL.so \
     vendor/samsung/lt02wifi/proprietary/lib/libGLESv2SC.so:system/lib/libGLESv2SC.so \
-    vendor/samsung/lt02wifi/proprietary/lib/libHWComposerGC.so:system/lib/libHWComposerGC.so \
     vendor/samsung/lt02wifi/proprietary/lib/libMrvlOmx.so:system/lib/libMrvlOmx.so \
     vendor/samsung/lt02wifi/proprietary/lib/lib_SamsungRec_V01006.so:system/lib/lib_SamsungRec_V01006.so \
     vendor/samsung/lt02wifi/proprietary/lib/lib_Samsung_Resampler.so:system/lib/lib_Samsung_Resampler.so \
