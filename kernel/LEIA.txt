@@ -1,0 +1,9 @@
+Kernel 6.6 do SM-T210 (lt02wifi), estagio u1: o zImage-dtb (TARGET_PREBUILT_KERNEL) e o ramdisk vazio do
+boot.img que o build do 17.1 monta (BOARD_MKBOOTIMG_ARGS), no formato do lt02/tools/pack-u1.sh.
+Fonte: ~/Arquivo/Android/lt02wifi/src/kernel-6.6, branch lt02wifi, commit 674ed94b0e75.
+Feito por lt02/build.sh u1 e lt02/tools/pack-u1.sh em u1-674ed94b0; trazido por tools/kernel-pro-vendor.sh do device.
+stage u1, kernel-6.6 674ed94b0e75, 2026-10-25 01:59
+sha256 zImage-dtb 8421cd04ff9781d88a94407d2d13446f9d656cc73ea14dfe610d3d4f9d41746c
+sha256 ramdisk-vazio.cpio.gz 473a2145cc81b64dab12043ca3e577ee2971a026562d987c2afa26becdd55c8a
+sha256 boot.img do pack-u1 39024c1bb49fc70ff90ea2049b72f76400f67e63041c99bfb3618ff18c3c9989
+bootargs do DT: console=tty0 loglevel=7 rdinit=/init root=/dev/mmcblk0p14 rootfstype=ext4 rootwait rootflags=ro init=/init androidboot.hardware=pxa988 androidboot.selinux=permissive androidboot.boot_devices=soc/d4200000.axi/d4281000.mmc androidboot.lt02_kernel=6.6 printk.devkmsg=on log_buf_len=1M lt02_bootguard.deadline=600

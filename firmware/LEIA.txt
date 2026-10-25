@@ -1,0 +1,5 @@
+Firmware do Wi-Fi SD8787 que o mwifiex do kernel 6.6 pede (mrvl/sd8787_uapsta.bin), pelo ueventd, do
+/vendor/firmware. Versao 14.68.35.p66 do linux-firmware (pacote Gentoo sys-kernel/linux-firmware-20260622,
+licenca LICENCE.Marvell do linux-firmware: redistribuicao do binario sem modificacao). O do stock era o
+14.66.35.p47 (o mesmo recusa o cmd 0x242; o p66 e o que o tablet usa desde 23/10).
+sha256 bcb105057e8171e621908fbd036b9f3a6cdea75f6761b1dcb584626bd4a10b88
